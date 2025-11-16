@@ -79,14 +79,14 @@ select {
     font-weight: 400;
     font-size: 16px;
     list-style-image: url(./Vector2.svg);
-    padding-left: 20px;
+    padding: 0 20px;
     /* Стили для маркированного списка во второй секции */
 }
 
 .books-list {
     font-weight: 400;
     font-size: 16px;
-    padding-left: 20px;
+    padding: 0 20px;
     /* Стили для нумерованного списка во второй секции */
 }
 
@@ -128,17 +128,18 @@ select {
 table {
     border-collapse: collapse;
     border: 1px solid #95a1bb;
+    font-size: 14px;
     /* Стили для таблицы */
 }
 
 th, td {
-    padding: 10px 15px;
+    padding: 12px 15px;
     /* Стили для ячеек таблицы */
 }
 
 footer {
     background: rgba(163, 167, 255, 0.3);
-    padding: 26px 0 27px;
+    padding: 26px 0;
     /* Стили для футера */
 }
 
